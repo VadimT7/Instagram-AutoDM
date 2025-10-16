@@ -1,6 +1,9 @@
 """
 Main Instagram DM Automation System
 """
+import utils.http_session
+import utils.transport
+import utils.session
 import sys
 import time
 import random
